@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "nombre_stations": 5,
   "stations": {
     "Seine": {
       "station": "H320000104",
       "nom": "Seine à Vernon",
-      "qmj_m3_s": 176.364,
-      "volume_m3_jour": 15237850.0,
-      "volume_millions_m3_jour": 15.238
+      "qmj_m3_s": 175.653,
+      "volume_m3_jour": 15176419.0,
+      "volume_millions_m3_jour": 15.176
     },
     "Loire": {
       "station": "M530001010",
       "nom": "Loire à Montjean-sur-Loire",
-      "qmj_m3_s": 423.644,
-      "volume_m3_jour": 36602842.0,
-      "volume_millions_m3_jour": 36.603
+      "qmj_m3_s": 411.069,
+      "volume_m3_jour": 35516362.0,
+      "volume_millions_m3_jour": 35.516
     },
     "Rhone": {
       "station": "V720001002",
       "nom": "Rhône à Tarascon",
-      "qmj_m3_s": 1306.012,
-      "volume_m3_jour": 112839437.0,
-      "volume_millions_m3_jour": 112.839
+      "qmj_m3_s": 1264.043,
+      "volume_m3_jour": 109213315.0,
+      "volume_millions_m3_jour": 109.213
     },
     "Garonne": {
       "station": "O900001002",
       "nom": "Garonne à Tonneins",
-      "qmj_m3_s": 252.074,
-      "volume_m3_jour": 21779194.0,
-      "volume_millions_m3_jour": 21.779
+      "qmj_m3_s": 215.595,
+      "volume_m3_jour": 18627408.0,
+      "volume_millions_m3_jour": 18.627
     },
     "Dordogne": {
       "station": "P555001001",
       "nom": "Dordogne à Pessac-sur-Dordogne",
-      "qmj_m3_s": 266.566,
-      "volume_m3_jour": 23031302.0,
-      "volume_millions_m3_jour": 23.031
+      "qmj_m3_s": 209.216,
+      "volume_m3_jour": 18076262.0,
+      "volume_millions_m3_jour": 18.076
     }
   },
   "total": {
-    "debit_m3_s": 2424.66,
-    "volume_m3_jour": 209490625.0,
-    "volume_millions_m3_jour": 209.491
+    "debit_m3_s": 2275.576,
+    "volume_m3_jour": 196609766.0,
+    "volume_millions_m3_jour": 196.61
   }
 }
